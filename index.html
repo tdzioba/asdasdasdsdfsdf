@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja Bajerancka Strona</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            color: white;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .blob {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(180deg, #4f46e5 0%, #9333ea 100%);
+            filter: blur(80px);
+            border-radius: 50%;
+            z-index: -1;
+            animation: move 20s infinite alternate;
+        }
+        @keyframes move {
+            from { transform: translate(-10%, -10%); }
+            to { transform: translate(20%, 20%); }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <div class="blob top-0 left-0"></div>
+    <div class="blob bottom-0 right-0" style="animation-delay: -10s; background: #06b6d4;"></div>
+
+    <nav class="fixed w-full z-50 glass py-4 px-6 flex justify-between items-center">
+        <div class="text-2xl font-bold bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">
+            FUTURE<span class="text-white">WEB</span>
+        </div>
+        <div class="hidden md:flex space-x-8">
+            <a href="#home" class="hover:text-cyan-400 transition">Start</a>
+            <a href="#features" class="hover:text-cyan-400 transition">Funkcje</a>
+            <a href="#about" class="hover:text-cyan-400 transition">O nas</a>
+            <a href="#contact" class="px-5 py-2 bg-indigo-600 rounded-full hover:bg-indigo-500 transition shadow-lg shadow-indigo-500/50">Kontakt</a>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center px-4">
+        <h1 data-aos="fade-up" class="text-5xl md:text-8xl font-extrabold mb-6 tracking-tight">
+            Tworzymy <span class="bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">Przyszłość</span>
+        </h1>
+        <p data-aos="fade-up" data-aos-delay="200" class="text-gray-300 max-w-2xl text-lg md:text-xl mb-10">
+            Nowoczesny design, niesamowita wydajność i technologie, które zmieniają zasady gry. Sprawdź, co możemy dla Ciebie zrobić.
+        </p>
+        <div data-aos="fade-up" data-aos-delay="400" class="flex space-x-4">
+            <a href="#features" class="px-8 py-4 bg-white text-indigo-900 font-bold rounded-xl hover:scale-105 transition-transform duration-300">Zaczynajmy</a>
+            <button class="px-8 py-4 glass rounded-xl hover:bg-white/10 transition-colors">Dowiedz się więcej</button>
+        </div>
+    </section>
+
+    <section id="features" class="py-24 px-6 max-w-7xl mx-auto">
+        <h2 data-aos="fade-right" class="text-4xl font-bold mb-16 text-center">Dlaczego my?</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div data-aos="zoom-in" data-aos-delay="100" class="glass p-8 rounded-3xl hover:-translate-y-2 transition-transform duration-300">
+                <div class="w-14 h-14 bg-indigo-500 rounded-2xl mb-6 flex items-center justify-center text-2xl">⚡</div>
+                <h3 class="text-xl font-bold mb-4">Szybkość</h3>
+                <p class="text-gray-400">Twoja strona będzie działać szybciej niż kiedykolwiek dzięki optymalizacji kodu.</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="200" class="glass p-8 rounded-3xl hover:-translate-y-2 transition-transform duration-300 border-indigo-500/50">
+                <div class="w-14 h-14 bg-purple-500 rounded-2xl mb-6 flex items-center justify-center text-2xl">🎨</div>
+                <h3 class="text-xl font-bold mb-4">Design</h3>
+                <p class="text-gray-400">Piękne, nowoczesne interfejsy, które przyciągają oko i zatrzymują użytkownika.</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="300" class="glass p-8 rounded-3xl hover:-translate-y-2 transition-transform duration-300">
+                <div class="w-14 h-14 bg-cyan-500 rounded-2xl mb-6 flex items-center justify-center text-2xl">🛡️</div>
+                <h3 class="text-xl font-bold mb-4">Bezpieczeństwo</h3>
+                <p class="text-gray-400">Stosujemy najnowsze standardy bezpieczeństwa, aby chronić Twoje dane.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 bg-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1" data-aos="fade-right">
+                <div class="relative w-full aspect-square max-w-md mx-auto">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-indigo-600 to-purple-600 rounded-3xl rotate-6 opacity-20"></div>
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Work" class="rounded-3xl shadow-2xl relative z-10">
+                </div>
+            </div>
+            <div class="flex-1" data-aos="fade-left">
+                <h2 class="text-4xl font-bold mb-6">Wizja i Pasja</h2>
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                    Nie tworzymy tylko stron. Tworzymy cyfrowe doświadczenia. Nasz zespół składa się z pasjonatów, którzy nie boją się wyzwań i zawsze mierzą wysoko. Każdy projekt traktujemy indywidualnie, dbając o najmniejszy detal.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> Ponad 100 ukończonych projektów</li>
+                    <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> Wsparcie techniczne 24/7</li>
+                    <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> Gwarancja najwyższej jakości</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto glass p-10 md:p-16 rounded-[40px]" data-aos="flip-up">
+            <h2 class="text-4xl font-bold mb-8 text-center">Napisz do nas</h2>
+            <form class="grid grid-cols-1 gap-6">
+                <input type="text" placeholder="Twoje Imię" class="bg-white/10 border border-white/20 p-4 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 transition">
+                <input type="email" placeholder="Email" class="bg-white/10 border border-white/20 p-4 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 transition">
+                <textarea placeholder="W czym możemy pomóc?" rows="4" class="bg-white/10 border border-white/20 p-4 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"></textarea>
+                <button type="submit" class="w-full py-4 bg-indigo-600 hover:bg-indigo-500 font-bold rounded-xl transition duration-300 shadow-xl shadow-indigo-600/30">Wyślij wiadomość</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-500 border-t border-white/10">
+        <p>&copy; 2026 FutureWeb. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+</body>
+</html>
